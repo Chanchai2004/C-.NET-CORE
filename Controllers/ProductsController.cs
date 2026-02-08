@@ -29,7 +29,7 @@ namespace Dot_Net.Controllers
         }
 
         // GET: /api/Products/{id} - ดึงข้อมูลสินค้าตาม Id
-        [HttpGet(\"{id}\")]
+        [HttpGet("{id}")]
         public async Task<ActionResult<Product>> Get(int id)
         {
             // เรียก repository เพื่อดึงข้อมูลสินค้าตาม Id
@@ -53,7 +53,7 @@ namespace Dot_Net.Controllers
         }
 
         // PUT: /api/Products/{id} - แก้ไขข้อมูลสินค้า
-        [HttpPut(\"{id}\")]
+        [HttpPut("{id}")]
         public async Task<IActionResult> Put(int id, Product product)
         {
             // ตรวจสอบว่า Id ใน URL ตรงกับ Id ใน body หรือไม่
@@ -69,7 +69,7 @@ namespace Dot_Net.Controllers
         }
 
         // DELETE: /api/Products/{id} - ลบสินค้า
-        [HttpDelete(\"{id}\")]
+        [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
             // เรียก repository เพื่อลบสินค้า
